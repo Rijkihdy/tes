@@ -1,0 +1,9 @@
+doc_id,title,content,category
+KB001,Password Reset Policy,"Users can reset their password using the forgot password page. If reset fails, escalate to IT support.",Account Access
+KB002,Invoice Schedule,"Invoices are generated every Monday and sent to the registered billing email.",Billing
+KB003,API Error Handling,"API 500 errors should be escalated to engineering with request ID and timestamp.",Technical Issue
+KB004,Data Export Request,"Data export requests must include date range, requester email, and business justification.",Data Request
+KB005,Account Lockout Policy,"Accounts are locked after 5 failed login attempts within 10 minutes. Users must wait 30 minutes or contact IT support to unlock.",Account Access
+KB006,Refund Policy,"Refunds are processed within 7 business days after approval by the finance team.",Billing
+KB007,Product Feature Request,"Feature requests should be submitted through the product portal and are reviewed monthly by the product team.",Product Question
+KB008,Software Update Procedure,"Software updates are deployed every second Tuesday of the month. Critical patches may be deployed earlier if approved by engineering lead.",Technical Issue

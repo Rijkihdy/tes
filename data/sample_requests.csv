@@ -1,0 +1,11 @@
+request_id,user_input,expected_intent,expected_action
+R001,How do I reset my password?,knowledge_question,answer_from_kb
+R002,I cannot login after resetting my password,ticket_triage,categorize_and_prioritize
+R003,Create a task for finance to follow up missing invoice,create_task,generate_task_object
+R004,Can I change my company tax ID?,cannot_answer,escalate_to_human
+R005,When are invoices generated?,knowledge_question,answer_from_kb
+R006,I am getting API 500 error on checkout,ticket_triage,categorize_and_prioritize
+R007,Create a task for IT to unlock my account,create_task,generate_task_object
+R008,What is the refund processing time?,knowledge_question,answer_from_kb
+R009,My account got locked after failed logins,ticket_triage,categorize_and_prioritize
+R010,Can you summarize the last product meeting notes?,summarize_request,cannot_answer

@@ -1,0 +1,6 @@
+# No external dependencies required — pure Python 3 standard library.
+# (csv, re, json, os are all built-in)
+#
+# Optional, if you later want to swap in real embeddings / an LLM API:
+# openai
+# scikit-learn

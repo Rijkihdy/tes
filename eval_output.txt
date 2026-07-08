@@ -1,0 +1,13 @@
+ID    Expected            Predicted           Correct   Tools Used
+R001  knowledge_question  knowledge_question  Yes       ['classify_request', 'search_knowledge_base']
+R002  ticket_triage       ticket_triage       Yes       ['classify_request', 'search_knowledge_base']
+R003  create_task         create_task         Yes       ['classify_request', 'create_task_object']
+R004  cannot_answer       knowledge_question  No        ['classify_request', 'search_knowledge_base']
+R005  knowledge_question  knowledge_question  Yes       ['classify_request', 'search_knowledge_base']
+R006  ticket_triage       ticket_triage       Yes       ['classify_request', 'search_knowledge_base']
+R007  create_task         create_task         Yes       ['classify_request', 'create_task_object']
+R008  knowledge_question  knowledge_question  Yes       ['classify_request', 'search_knowledge_base']
+R009  ticket_triage       ticket_triage       Yes       ['classify_request', 'search_knowledge_base']
+R010  summarize_request   cannot_answer       No        ['classify_request', 'escalate_to_human']
+
+Intent accuracy: 8/10 = 80.0%
